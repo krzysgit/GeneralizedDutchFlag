@@ -1,0 +1,25 @@
+# --- Executables and Objects ---
+*.exe
+*.out
+*.o
+*.obj
+*.test
+# --- VS Code specific ---
+.vscode/ipch/
+.vscode/msvc/
+.vscode/*.log
+# Optional: Ignore the whole .vscode folder if you want others to use their own settings
+# .vscode/
+
+# --- Python (if you use it for testing/stressing) ---
+__pycache__/
+*.py[cod]
+
+# --- OS specific ---
+.DS_Store
+Thumbs.db
+
+# --- Large Input/Output files ---
+# Often useful to keep sample inputs, but ignore massive stress-test files
+stress_input.txt
+stress_output.txt
