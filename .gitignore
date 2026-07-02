@@ -8,6 +8,7 @@
 .vscode/ipch/
 .vscode/msvc/
 .vscode/*.log
+.vscode
 # Optional: Ignore the whole .vscode folder if you want others to use their own settings
 # .vscode/
 
@@ -23,3 +24,6 @@ Thumbs.db
 # Often useful to keep sample inputs, but ignore massive stress-test files
 stress_input.txt
 stress_output.txt
+
+.in
+makefile
