@@ -19,9 +19,9 @@ void sort(std::vector<int>& numbers, size_t k) {
     }
 }
 void move_cyclicly(std::vector<int*>& v) {
-    int last = *v[v.size() - 1];
-    for (size_t i = 0; i < v.size() - 1; ++i) {
-        *v[i + i] = *v[i];
+    int last = *v.back();
+    for (size_t i = v.size() - 1; i >= 1; --i) {
+        *v[i] = *v[i - 1];
     }
     *v[0] = last;
 }
